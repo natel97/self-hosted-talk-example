@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [new URL("https://melbjs.com/avatars/**.jpg")],
   },
+  output: "standalone",
 };
 
 export default nextConfig;

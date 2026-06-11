@@ -8,6 +8,11 @@ WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 
+ARG GIT_SHA
+ARG ASSET_PREFIX
+ENV GIT_SHA=$GIT_SHA
+ENV ASSET_PREFIX=$ASSET_PREFIX
+
 ENV NEXT_TELEMETRY_DISABLED=1
 RUN npm run build
 

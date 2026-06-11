@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
     remotePatterns: [new URL("https://melbjs.com/avatars/**.jpg")],
   },
   output: "standalone",
+  deploymentId: process.env.GIT_SHA,
+  assetPrefix: process.env.ASSET_PREFIX,
 };
 
 export default nextConfig;
